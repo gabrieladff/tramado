@@ -56,7 +56,7 @@ export default function Artistas({ onNavigate }: ArtistasProps) {
 
           <div className="border-t border-linha pt-8 grid grid-cols-1 md:grid-cols-3 gap-6">
             <div className="space-y-1">
-              <span className="font-archivo text-4xl md:text-[48px] font-black text-barro block">200+</span>
+              <span className="font-archivo text-4xl md:text-[48px] font-black text-barro block">{allArtistas.length}</span>
               <span className="font-sans text-xs font-bold text-tinta-muted uppercase tracking-wider">Artistas catalogados</span>
             </div>
             <div className="space-y-1 border-y md:border-y-0 md:border-x border-linha py-4 md:py-0 md:px-6">
@@ -154,12 +154,7 @@ export default function Artistas({ onNavigate }: ArtistasProps) {
               EM DESTAQUE AGORA
             </h3>
             <span className="font-mono text-xs text-tinta-muted font-bold uppercase tracking-wider">
-              {filteredArtistas.length} DE 200+ ARTISTAS EXIBIDOS
-            </span>
-          </div>
-
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-            {filteredArtistas.map((artist: Artista) => (
+              {filteredArtistas.length} DE {allArtistas.length} ARTISTAS EXIBIDOS
               <div 
                 key={artist.slug}
                 onClick={() => onNavigate?.(`artista-${artist.slug}`)}
@@ -220,7 +215,7 @@ export default function Artistas({ onNavigate }: ArtistasProps) {
               onClick={() => alert("Todo o catálogo de artistas está pre-visualizado na lista filtrável acima.")}
               className="bg-transparent text-tinta border border-tinta hover:bg-tinta hover:text-papel-claro transition-colors px-8 py-3.5 rounded-[6px] font-sans font-bold text-xs uppercase tracking-[0.16em]"
             >
-              VER TODOS OS 200+ ARTISTAS
+              VER TODOS OS {allArtistas.length} ARTISTAS
             </button>
           </div>
         </div>
