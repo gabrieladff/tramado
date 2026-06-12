@@ -74,7 +74,7 @@ export default function Home({ onNavigate }: HomeProps) {
         {/* Hero content */}
         <div className="max-w-[1280px] mx-auto w-full relative z-2 text-left space-y-6">
           <span className="font-sans text-[11px] font-bold uppercase tracking-[0.2em] text-barro block">
-            ARQUIVO DIGITAL · PERNAMBUCO · 2026
+            ACERVO DIGITAL · PERNAMBUCO · 2026
           </span>
 
           <h1 className="font-archivo text-5xl md:text-[84px] font-black uppercase leading-[0.92] tracking-tighter text-tinta max-w-4xl">
