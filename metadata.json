@@ -1,6 +1,6 @@
 {
   "name": "Tramado",
-  "description": "Arquivo digital de memória viva da cultura pernambucana voltado para designers brasileiros.",
+  "description": "Acervo digital de memória viva da cultura pernambucana voltado para designers brasileiros.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }

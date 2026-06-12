@@ -20,7 +20,7 @@ export default function Footer({ onNavigate }: FooterProps) {
               TRAMADO
             </div>
             <p className="font-mono text-[11px] text-tinta-muted tracking-wide">
-              © {currentYear} TRAMADO. ARQUIVO DIGITAL DA CULTURA PERNAMBUCANA.
+              © {currentYear} TRAMADO. ACERVO DIGITAL DA CULTURA PERNAMBUCANA.
             </p>
           </div>
 
