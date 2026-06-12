@@ -155,6 +155,11 @@ export default function Artistas({ onNavigate }: ArtistasProps) {
             </h3>
             <span className="font-mono text-xs text-tinta-muted font-bold uppercase tracking-wider">
               {filteredArtistas.length} DE {allArtistas.length} ARTISTAS EXIBIDOS
+            </span>
+          </div>
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            {filteredArtistas.map((artist: Artista) => (
               <div 
                 key={artist.slug}
                 onClick={() => onNavigate?.(`artista-${artist.slug}`)}
