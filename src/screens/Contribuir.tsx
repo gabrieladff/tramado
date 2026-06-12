@@ -75,7 +75,7 @@ export default function Contribuir({ contexto = null, item = null, onNavigate }:
           <div className="space-y-4">
             <h1 className="font-archivo text-4xl md:text-[68px] font-black uppercase leading-[0.92] tracking-tighter text-tinta">
               CONTRIBUA COM O<br />
-              ARQUIVO VIVO DO TRAMADO
+              ACERVO VIVO DO TRAMADO
             </h1>
             <p className="font-fraunces italic text-base md:text-[18px] text-tinta-suave max-w-3xl leading-relaxed">
               O acervo do Tramado é construído coletivamente por designers, catalogadores e guardiões da memória viva de Pernambuco. Ajude-nos a preencher lacunas críticas de registros, fotografias idôneas, relatos orais históricos e metadados.
@@ -229,12 +229,12 @@ export default function Contribuir({ contexto = null, item = null, onNavigate }:
                     type="checkbox" 
                     required
                     checked={termsAccepted}
-                    onChange={(e) => setTermsAccepted(e.target.checked)}
-                    className="mt-1 rounded border-linha text-tinta focus:ring-tinta cursor-pointer"
-                  />
-                  <label htmlFor="chk-terms" className="font-sans text-xs text-tinta-suave leading-relaxed select-none cursor-pointer">
-                    Declaro formalmente que estas informações provêm de fontes autênticas, documentos catalogados ou testemunho material legítimo própria e aceito a cessão gratuita para conservação perpétua no arquivo público digital de licença aberta do <span className="font-bold">Tramado</span>.
-                  </label>
+                      onChange={(e) => setTermsAccepted(e.target.checked)}
+                      className="mt-1 rounded border-linha text-tinta focus:ring-tinta cursor-pointer"
+                    />
+                    <label htmlFor="chk-terms" className="font-sans text-xs text-tinta-suave leading-relaxed select-none cursor-pointer">
+                      Declaro formalmente que estas informações provêm de fontes autênticas, documentos catalogados ou testemunho material legítimo própria e aceito a cessão gratuita para conservação perpétua no acervo público digital de licença aberta do <span className="font-bold">Tramado</span>.
+                    </label>
                 </div>
 
                 {/* Form Button */}
