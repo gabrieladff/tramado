@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap');
+
+@theme {
+  --font-archivo: "Archivo Black", sans-serif;
+  --font-fraunces: "Fraunces", serif;
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+  
+  /* Natural pigment colors specified in the instructions */
+  --color-barro: #C73E1D;
+  --color-esmalte: #1B4965;
+  --color-fogo: #E89B2E;
+  --color-mangue: #2D5F3F;
+  --color-papel: #F4EFE6;
+  --color-papel-claro: #FAF7F0;
+  --color-tinta: #1A1A1A;
+  --color-tinta-suave: #3A3530;
+  --color-tinta-muted: #6B655E;
+  --color-linha: #D8D2C4;
+  --color-linha-clara: #E8E2D4;
+  --color-branco: #FFFFFF;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #FAF7F0; /* Default background is paper-clear */
+  color: #1A1A1A;
+  line-height: 1.65;
+}
+
+/* Custom animation effects */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes scaleUp {
+  from { opacity: 0; transform: scale(0.97); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+.animate-fadeIn {
+  animation: fadeIn 0.35s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-scaleUp {
+  animation: scaleUp 0.3s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Hide scrollbar for timelines */
+.timeline-scroll::-webkit-scrollbar {
+  height: 4px;
+}
+.timeline-scroll::-webkit-scrollbar-track {
+  background: #E8E2D4;
+}
+.timeline-scroll::-webkit-scrollbar-thumb {
+  background: #1A1A1A;
+}
+
+/* Base button transitions */
+button {
+  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
